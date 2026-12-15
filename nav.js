@@ -225,10 +225,12 @@
   const navWrap = document.createElement('div');
   navWrap.innerHTML = navHTML;
   document.body.insertBefore(navWrap, document.body.firstChild);
-  /* ── INJECT FOOTER ── */
-  const footerWrap = document.createElement('div');
-  footerWrap.innerHTML = footerHTML;
-  document.body.appendChild(footerWrap);
+  /* ── INJECT FOOTER (unless the page draws its own, as the home page does) ── */
+  if (!document.querySelector('footer')) {
+    const footerWrap = document.createElement('div');
+    footerWrap.innerHTML = footerHTML;
+    document.body.appendChild(footerWrap);
+  }
   /* ── MOBILE MENU ── */
   window.toggleMenu = function() {
     const btn = document.getElementById('hamburger');
