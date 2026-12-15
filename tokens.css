@@ -54,3 +54,25 @@
   --ds-sans:    'Jost', system-ui, -apple-system, sans-serif;
   --ds-hand:    'Caveat', cursive;   /* marginalia only, sparingly */
 }
+
+/* ============================================================
+   KIM'S PALETTE · 15 Dec 2026 (unified site)
+   Added beside the older names above, which stay for the pages
+   that still use them. New and rebuilt pages read these.
+     Primary blue-green  #49686B  (same as --ds-juniper)
+     Secondary blue      #5E7C96  large text only; #4F667A for small words
+     Warm cream          #F7F3EC  backgrounds
+     Gold                #C49A4E  details only, never text; #7E5F28 for a gold word
+     Sage                #7E9B84  accents only, never text; #56705B for a sage word
+     Body text           #2C2A27
+   ============================================================ */
+:root {
+  --ds-cream:                #F7F3EC;
+  --ds-body-text:            #2C2A27;
+  --ds-blue-secondary:       #5E7C96;
+  --ds-blue-secondary-text:  #4F667A;
+  --ds-gold:                 #C49A4E;
+  --ds-gold-text:            #7E5F28;
+  --ds-sage:                 #7E9B84;
+  --ds-sage-text:            #56705B;
+}

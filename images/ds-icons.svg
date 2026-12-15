@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<!--
+  Delight & Savor · functional line icons (preview, Dec 2026)
+  One grid (24 × 24), one stroke (1.6, round caps & joins), one teal line
+  (currentColor) and at most one ochre accent (the ic-accent variable).
+  Always shown WITH a text label. Never recoloured per page.
+-->
+
+<symbol id="i-approach" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 5.6c3-1.2 6-1 9 .9 3-1.9 6-2.1 9-.9v12.6c-3-1.2-6-1-9 .9-3-1.9-6-2.1-9-.9z"/><path d="M12 6.5v12.6"/>
+  <path style="stroke:var(--ic-accent,#C49A4E)" d="M10.3 19.5q1.7 1.9 3.4 0"/>
+</symbol>
+
+<symbol id="i-curriculum" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="3" y="4.5" width="4" height="15.5" rx=".8"/><rect x="8.5" y="3.5" width="4.2" height="16.5" rx=".8"/>
+  <path d="M14.6 5.6l3.6-1 4 14.4-3.6 1z"/><path d="M2.5 20.5h12"/>
+  <path style="stroke:var(--ic-accent,#C49A4E)" d="M8.5 8.2h4.2"/>
+</symbol>
+
+<symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 11.6L12 4l9 7.6"/><path d="M5.4 9.8V20.5h13.2V9.8"/><path d="M15.8 6.7V3.8h2v4.6"/>
+  <path d="M10 20.5v-4a2 2 0 014 0v4"/>
+  <rect style="stroke:var(--ic-accent,#C49A4E)" x="10.8" y="9.6" width="2.4" height="2.4" rx=".3"/>
+</symbol>
+
+<symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/>
+  <path d="M7.6 13h.8M11.6 13h.8M15.6 13h.8M7.6 16.6h.8M11.6 16.6h.8"/>
+  <rect style="fill:var(--ic-accent,#C49A4E);stroke:none" x="15.2" y="15.8" width="1.8" height="1.8" rx=".3"/>
+</symbol>
+
+<symbol id="i-resume" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="9"/>
+  <path style="stroke:var(--ic-accent,#C49A4E);fill:var(--ic-accent,#C49A4E)" d="M10 8.4v7.2l5.6-3.6z"/>
+</symbol>
+
+<symbol id="i-teacher" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M2.5 9.4L12 5.4l9.5 4-9.5 4z"/><path d="M6.5 11.2v4.2c0 1.6 2.5 2.8 5.5 2.8s5.5-1.2 5.5-2.8v-4.2"/>
+  <path style="stroke:var(--ic-accent,#C49A4E)" d="M19.6 10.2v5.2"/><path style="fill:var(--ic-accent,#C49A4E);stroke:none" d="M18.8 15.4h1.6l.5 2.4h-2.6z"/>
+</symbol>
+
+<symbol id="i-syllabus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M5.5 3h9l4.5 4.5V21h-13.5z"/><path d="M8.5 11h7M8.5 14h7M8.5 17h4.5"/>
+  <path style="stroke:var(--ic-accent,#C49A4E)" d="M14.5 3v4.5H19"/>
+</symbol>
+
+<symbol id="i-assignments" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="4.5" y="5" width="15" height="16" rx="2"/><path d="M9 5V3.8h6V5"/>
+  <path d="M12 10h4.5M12 13.8h4.5M12 17.6h4.5"/>
+  <path style="stroke:var(--ic-accent,#C49A4E)" d="M7.4 10l.9.9 1.5-1.7M7.4 13.8l.9.9 1.5-1.7M7.4 17.6l.9.9 1.5-1.7"/>
+</symbol>
+
+<symbol id="i-writing" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 21.2c-.4-.6-5-6-5-9.4L9 7.3h6l2 4.5c0 3.4-4.6 8.8-5 9.4z"/><path d="M12 21v-7.2"/><circle cx="12" cy="12.6" r="1"/>
+  <rect style="stroke:var(--ic-accent,#C49A4E)" x="8.8" y="3" width="6.4" height="2.6" rx=".6"/>
+</symbol>
+
+<symbol id="i-commonplace" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="6.5" y="3" width="13" height="16.5" rx="1.6"/><path d="M4.5 6.8h3.5M4.5 10.4h3.5M4.5 14h3.5"/>
+  <path style="stroke:var(--ic-accent,#C49A4E)" d="M13.5 19.5v3l1.6-1.3 1.6 1.3v-3"/>
+</symbol>
+
+<symbol id="i-discussion" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4 7a3.5 3.5 0 013.5-3.5h9A3.5 3.5 0 0120 7v5.6a3.5 3.5 0 01-3.5 3.5H10.2L6 20v-4.1A3.5 3.5 0 014 12.6z"/>
+  <circle style="fill:var(--ic-accent,#C49A4E);stroke:none" cx="8.6" cy="9.8" r="1"/><circle style="fill:var(--ic-accent,#C49A4E);stroke:none" cx="12" cy="9.8" r="1"/><circle style="fill:var(--ic-accent,#C49A4E);stroke:none" cx="15.4" cy="9.8" r="1"/>
+</symbol>
+
+<symbol id="i-look" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.3 15.3l5.2 5.2"/>
+  <path style="stroke:var(--ic-accent,#C49A4E)" d="M7.4 9.4a3.4 3.4 0 012.8-2.5"/>
+</symbol>
+
+<symbol id="i-thread" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse cx="9.5" cy="5" rx="5.5" ry="1.8"/><path d="M4 5v14M15 5v14"/><ellipse cx="9.5" cy="19" rx="5.5" ry="1.8"/>
+  <path d="M4 9h11M4 12h11M4 15h11"/>
+  <path style="stroke:var(--ic-accent,#C49A4E)" d="M15 13.5c2.2 0 2.4 3.2 4.6 3.4 1 .1 1.6-.4 2-.9"/>
+</symbol>
+
+<symbol id="i-rubric" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 20.5h18"/><rect x="5" y="13" width="3.2" height="7.5"/><rect x="10.4" y="9" width="3.2" height="11.5"/>
+  <rect style="stroke:var(--ic-accent,#C49A4E)" x="15.8" y="4.5" width="3.2" height="16"/>
+</symbol>
+
+<symbol id="i-print" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M7 8V3.5h10V8"/><path d="M7 16.5H5.5a2 2 0 01-2-2V10a2 2 0 012-2h13a2 2 0 012 2v4.5a2 2 0 01-2 2H17"/>
+  <rect x="7" y="13.5" width="10" height="7"/><circle cx="17" cy="11" r=".5"/>
+  <path style="stroke:var(--ic-accent,#C49A4E)" d="M9.2 16.3h5.6M9.2 18.4h3.8"/>
+</symbol>
+
+<symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4 14.5v4a2 2 0 002 2h12a2 2 0 002-2v-4"/>
+  <path style="stroke:var(--ic-accent,#C49A4E)" d="M12 3.5v10.5M8 10l4 4 4-4"/>
+</symbol>
+
+<symbol id="i-bookmark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6.5 21V4.5a1 1 0 011-1h9a1 1 0 011 1V21"/>
+  <path style="stroke:var(--ic-accent,#C49A4E)" d="M6.5 21l5.5-4.4 5.5 4.4"/>
+</symbol>
+
+<symbol id="i-honors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/>
+  <circle style="fill:var(--ic-accent,#C49A4E);stroke:none" cx="12" cy="12.4" r="1.1"/>
+</symbol>
+
+<symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 018 0v2.5"/>
+  <circle style="fill:var(--ic-accent,#C49A4E);stroke:none" cx="12" cy="14.6" r="1.4"/><path style="stroke:var(--ic-accent,#C49A4E)" d="M12 15.6v2.4"/>
+</symbol>
+
+<symbol id="i-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="9"/>
+  <path style="stroke:var(--ic-accent,#C49A4E)" d="M8 12.4l2.8 2.8 5.4-5.6"/>
+</symbol>
+
+<!-- Small, functional echo of the signature "A Literary Conversation" artwork -->
+<symbol id="i-conversation" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M1.8 13.4c1.6-.7 3.2-.6 4.4.4 1.2-1 2.8-1.1 4.4-.4v6c-1.6-.7-3.2-.6-4.4.4-1.2-1-2.8-1.1-4.4-.4z"/>
+  <path d="M13.4 13.4c1.6-.7 3.2-.6 4.4.4 1.2-1 2.8-1.1 4.4-.4v6c-1.6-.7-3.2-.6-4.4.4-1.2-1-2.8-1.1-4.4-.4z"/>
+  <path style="stroke:var(--ic-accent,#C49A4E)" d="M6.2 12.6C5.6 6.4 13.4 3.6 14.2 7.6c.5 2.6-3.4 2.8-3 .6.5-2.6 6.8-3 6.6 4.4"/>
+</symbol>
+
+
+<symbol id="i-reading-room" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 3.5h8l3 7.5H5z"/><path d="M12 11v7.5"/><path d="M7.5 20.5h9"/><path d="M4.5 16.5c2 1.2 4.6 1.9 7.5 1.9s5.5-.7 7.5-1.9"/>
+  <path style="stroke:var(--ic-accent,#C49A4E)" d="M9.2 7.2h5.6"/>
+</symbol>
+
+<symbol id="i-shop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4.5 9.5h15l-1.2 10.2a1.5 1.5 0 01-1.5 1.3H7.2a1.5 1.5 0 01-1.5-1.3z"/><path d="M8.5 9.5V7a3.5 3.5 0 017 0v2.5"/>
+  <path style="stroke:var(--ic-accent,#C49A4E)" d="M9.5 14h5"/>
+</symbol>
+<!-- Quiet utility glyphs (no accent) -->
+<symbol id="i-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.5l6.5 6.5L9 18.5"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5.5L8.5 12l6.5 6.5"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12h14M13 6.5l5.5 5.5-5.5 5.5"/></symbol>
+<symbol id="i-person" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20.5c1.2-3.6 4-5.4 7.5-5.4s6.3 1.8 7.5 5.4"/></symbol>
+</svg>
