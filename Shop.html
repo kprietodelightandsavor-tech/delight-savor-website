@@ -84,6 +84,32 @@ h1,h2,h3{font-family:var(--display);font-weight:600;color:var(--ink);line-height
 .shop-collection .journal-pair .shot img{height:auto;width:100%;display:block}
 .shop-collection .journal-pair .body{height:100%}
 @media(max-width:820px){.shop-collection .grid.g4,.shop-collection .grid.journal-pair{grid-template-columns:1fr;max-width:560px}.shop-collection .g4 .shot.ds-ledge{width:min(76%,265px);margin-inline:auto}.shop-collection .feature{grid-template-columns:1fr;gap:12px}.shop-collection .feature .f-buy{text-align:left}.shop-collection .ds-heading{margin-top:44px}.journal-welcome{flex-direction:column;text-align:center}.journal-welcome img{width:min(75%,280px)}.journal-welcome p{font-size:21px}.shop-collection .rot-row{grid-template-columns:1fr;gap:5px}.shop-collection .rot-row .rt{display:block}}
+
+/* Shop typography and shelf alignment */
+#reading-room .rr-meta,.shop-collection .price,.shop-collection .feature .f-buy p{text-wrap:balance}
+.shop-collection .feature .f-badge{background:none;color:#704b20;padding:0;border:0}
+.shop-collection .product .foot a.go{text-decoration:none}
+.shop-collection .journal-pair .product{border-radius:0}
+.shop-collection .rotation .rlede,.shop-collection .rotation h3{text-align:center;text-wrap:balance;margin-inline:auto}
+.shop-collection .rot-row .rt{display:block;text-wrap:pretty}
+.shop-collection .feature .f-cta{min-width:11.5em;text-align:center}
+@media(min-width:821px){
+ .shop-collection .g4 .price small{display:block;min-height:2.8em}
+ .shop-collection .rot-row>span:nth-child(2){display:grid;grid-template-columns: minmax(185px,32%) 1fr;gap:18px;align-items:baseline}
+}
+@media(min-width:961px){#reading-room .rr-book h3{min-height:2.32em}}
+@media(min-width:341px) and (max-width:640px){
+ #reading-room .rr-grid .rr-book:last-child:nth-child(odd){grid-column:1/-1;width:calc((100% - var(--gap))/2);justify-self:center}
+}
+@media(max-width:640px){
+ #rr-title span{display:block}
+ .shop-collection .feature .f-cta{display:block;width:100%}
+ .shop-collection .feature .f-buy{width:100%;max-width:none}
+}
+@media(max-width:420px){
+ .shop-collection .journal-pair .product{grid-template-columns:1fr;gap:16px;text-align:center}
+ .shop-collection .journal-pair .shot{width:100px;margin:auto}
+}
 </style>
 </head>
 <body>
@@ -92,7 +118,7 @@ h1,h2,h3{font-family:var(--display);font-weight:600;color:var(--ink);line-height
 <section class="rr-shelf" id="reading-room" aria-labelledby="rr-title">
     <div id="membership" style="text-align:center;margin:24px auto 32px">
       <span style="font:500 12px/1.5 var(--ds-sans);letter-spacing:.16em;text-transform:uppercase;color:#805823">Coming soon</span>
-      <h2 class="ds-heading" id="rr-title" style="margin-top:8px">The Reading Room Membership</h2>
+      <h2 class="ds-heading" id="rr-title" style="margin-top:8px"><span>The Reading Room</span> Membership</h2>
       <p class="ds-copy">Choose a book together and linger over the passages you love. Your family’s membership will include the full library of literary companions and <a href="#writing-table" style="color:#365758;text-decoration:underline">The Writing Table</a> for middle and high school.</p>
     </div>
     <h3 id="companions" style="text-align:center;scroll-margin-top:6rem;font:500 26px/1.25 var(--ds-display);color:#264d4e;margin:0 0 8px">Individual Book Companions</h3>
@@ -100,7 +126,7 @@ h1,h2,h3{font-family:var(--display);font-weight:600;color:var(--ink);line-height
     <div class="rr-grid">
       <article class="rr-book" id="the-penderwicks">
         <a class="rr-art" href="https://payhip.com/preview/yjNfG" aria-label="Preview the first week of The Penderwicks"><span class="ds-ledge"><img src="https://margin.delightandsavor.com/library/covers/penderwicks.jpg" alt="" loading="lazy" width="600" height="900"></span></a>
-        <div class="rr-info"><p class="rr-meta">Novel study · Middle school · 9 weeks</p><h3>The Penderwicks</h3>
+        <div class="rr-info"><p class="rr-meta">Novel study · Middle school · 9&nbsp;weeks</p><h3>The Penderwicks</h3>
         <p class="rr-author">Jeanne Birdsall</p><details class="rr-details"><summary>About this guide</summary><p class="rr-desc">Four sisters spend a summer at Arundel. Notice what each sister sees in Jeffrey that the adults miss.</p></details>
         <div class="rr-links"><a href="https://payhip.com/preview/yjNfG" aria-label="Free Week One PDF for The Penderwicks">Free Week One PDF</a>
         <a href="https://preview.mailerlite.io/forms/1836493/205157450003776844/share" aria-label="Email me a reminder about The Penderwicks">Email me a reminder</a>
@@ -108,7 +134,7 @@ h1,h2,h3{font-family:var(--display);font-weight:600;color:var(--ink);line-height
       </article>
       <article class="rr-book" id="a-place-to-hang-the-moon">
         <a class="rr-art" href="https://margin.delightandsavor.com/reading-room-samples/a-place-to-hang-the-moon-opening.pdf" aria-label="Preview the first week of A Place to Hang the Moon"><span class="ds-ledge"><img src="/moon-companion.jpg" alt="" loading="lazy" width="600" height="900"></span></a>
-        <div class="rr-info"><p class="rr-meta">Novel study · Middle school · 22 chapters</p><h3>A Place to Hang the Moon</h3>
+        <div class="rr-info"><p class="rr-meta">Novel study · Middle school · 22&nbsp;chapters</p><h3>A Place to Hang the Moon</h3>
         <p class="rr-author">Kate Albus</p><details class="rr-details"><summary>About this guide</summary><p class="rr-desc">A printable literary guide for reading and conversation at home, for the novel by Kate Albus.</p></details>
         <div class="rr-links"><a href="https://margin.delightandsavor.com/reading-room-samples/a-place-to-hang-the-moon-opening.pdf" aria-label="Free opening PDF for A Place to Hang the Moon">Free opening PDF</a>
         <a href="https://preview.mailerlite.io/forms/1836493/205157495234102729/share" aria-label="Email me a reminder about A Place to Hang the Moon">Email me a reminder</a>
@@ -116,7 +142,7 @@ h1,h2,h3{font-family:var(--display);font-weight:600;color:var(--ink);line-height
       </article>
       <article class="rr-book" id="the-old-man-and-the-sea">
         <a class="rr-art" href="https://margin.delightandsavor.com/reading-room-samples/the-old-man-and-the-sea-week-1.pdf" aria-label="Preview the first week of The Old Man and the Sea"><span class="ds-ledge"><img src="https://margin.delightandsavor.com/library/covers/the-old-man-and-the-sea.jpg" alt="" loading="lazy" width="600" height="900"></span></a>
-        <div class="rr-info"><p class="rr-meta">Novel study · High school · 10 weeks</p><h3>The Old Man and the Sea</h3>
+        <div class="rr-info"><p class="rr-meta">Novel study · High school · 10&nbsp;weeks</p><h3>The Old Man and the Sea</h3>
         <p class="rr-author">Ernest Hemingway</p><details class="rr-details"><summary>About this guide</summary><p class="rr-desc">Begin with Whitman’s night sky, then follow Santiago out to sea. What does he notice when he is alone?</p></details>
         <div class="rr-links"><a href="https://margin.delightandsavor.com/reading-room-samples/the-old-man-and-the-sea-week-1.pdf" aria-label="Free Week One PDF for The Old Man and the Sea">Free Week One PDF</a>
         <a href="https://preview.mailerlite.io/forms/1836493/205157517400999034/share" aria-label="Email me a reminder about The Old Man and the Sea">Email me a reminder</a>
@@ -124,7 +150,7 @@ h1,h2,h3{font-family:var(--display);font-weight:600;color:var(--ink);line-height
       </article>
       <article class="rr-book" id="a-midsummer-nights-dream">
         <a class="rr-art" href="https://payhip.com/preview/qwchb" aria-label="Preview the first week of A Midsummer Night’s Dream"><span class="ds-ledge"><img src="https://margin.delightandsavor.com/library/covers/a-midsummer-nights-dream.jpg" alt="" loading="lazy" width="600" height="900"></span></a>
-        <div class="rr-info"><p class="rr-meta">Play study · Middle &amp; high school · 10 weeks</p><h3>A Midsummer Night’s Dream</h3>
+        <div class="rr-info"><p class="rr-meta">Play study · Middle &amp; high school · 10&nbsp;weeks</p><h3>A Midsummer Night’s Dream</h3>
         <p class="rr-author">William Shakespeare</p><details class="rr-details"><summary>About this guide</summary><p class="rr-desc">Meet the lovers, fairies, and players in a retelling. Then choose parts and read the woodland scenes aloud.</p></details>
         <div class="rr-links"><a href="https://payhip.com/preview/qwchb" aria-label="Free Week One PDF for A Midsummer Night’s Dream">Free Week One PDF</a>
         <a href="https://preview.mailerlite.io/forms/1836493/205157540136224519/share" aria-label="Email me a reminder about A Midsummer Night’s Dream">Email me a reminder</a>
@@ -132,7 +158,7 @@ h1,h2,h3{font-family:var(--display);font-weight:600;color:var(--ink);line-height
       </article>
       <article class="rr-book" id="of-mice-and-men">
         <a class="rr-art" href="/samples/of-mice-and-men-week-one.pdf" aria-label="Preview the first week of Of Mice and Men"><span class="ds-ledge"><img src="/steinbeck-companion.jpg" alt="" loading="lazy" width="900" height="1350"></span></a>
-        <div class="rr-info"><p class="rr-meta">Novel study · High school · 6 weeks</p><h3 id="summer-co-op">Of Mice and Men</h3>
+        <div class="rr-info"><p class="rr-meta">Novel study · High school · 6&nbsp;weeks</p><h3 id="summer-co-op">Of Mice and Men</h3>
         <p class="rr-author">John Steinbeck</p><details class="rr-details"><summary>About this guide</summary><p class="rr-desc">Follow George and Lennie’s dream of a place of their own. How does its meaning change each time they tell the story?</p></details>
         <div class="rr-links"><a href="/samples/of-mice-and-men-week-one.pdf" aria-label="Free Week One PDF for Of Mice and Men">Free Week One PDF</a>
         <a href="https://preview.mailerlite.io/forms/1836493/205157569371572137/share" aria-label="Email me a reminder about Of Mice and Men">Email me a reminder</a>
@@ -148,9 +174,9 @@ h1,h2,h3{font-family:var(--display);font-weight:600;color:var(--ink);line-height
 </div>
 <h2 class="ds-heading" id="co-op">Full-Year Co-op Courses</h2>
 <p class="rr-online" id="co-op-sample"><a href="https://payhip.com/b/3Hwy6">Try two weeks of The Art of Attention free →</a> Teach the ending of <em>The Old Man and the Sea</em>, then help students build a literary argument. Includes both teacher plans and student handouts.</p>
-<a class="feature" id="school-year-co-op" href="https://payhip.com/b/kTe1O"><div><h3>School-year classroom license</h3><p>Teach the same rich literature and writing foundations in a classroom format: timed teacher plans, presentations, student handouts, pair-share and whole-class discussion. One teacher and one class for the school year.</p></div><div class="f-buy"><span class="f-price">$325 upfront</span><p>or $39/month for 9 months ($351 total)</p><span class="f-cta">Choose a license →</span></div></a>
-<h2 class="ds-heading">High School · The Rotation</h2><div class="rotation"><p class="rlede">Six years of living literature, each built around one question. Families join wherever they are &mdash; the years do not have to be taken in order.</p><div class="rot-row on"><span class="ry">Foundational</span><span><span class="rn">The Art of Grace</span> &nbsp;<span class="rt">The Scarlet Letter &middot; All Creatures Great and Small</span></span></div><div class="rot-row on"><span class="ry">Year One</span><span><span class="rn">The Art of Tragedy</span> &nbsp;<span class="rt">Macbeth &middot; Wuthering Heights</span></span></div><div class="rot-row on"><span class="ry">Year Two</span><span><span class="rn">The Art of Attention</span> &nbsp;<span class="rt">Poetry &amp; The Old Man and the Sea &middot; A Midsummer Night&rsquo;s Dream</span></span></div><div class="rot-row"><span class="ry">Year Three</span><span><span class="rn">The Art of Story</span> &nbsp;<span class="rt">The Odyssey &middot; Canterbury Tales &amp; Short Stories</span></span></div><div class="rot-row"><span class="ry">Year Four</span><span><span class="rn">The Art of Wit</span> &nbsp;<span class="rt">Much Ado About Nothing &middot; Poetry Mini &amp; Pride and Prejudice</span></span></div><div class="rot-row"><span class="ry">Year Five</span><span><span class="rn">The Art of Integrity</span> &nbsp;<span class="rt">Jekyll &amp; Hyde &middot; Jane Eyre</span></span></div></div>
-<h2 class="ds-heading" id="middle-school">Middle School · The Arc</h2><div class="rotation"><h3>Living Stories &amp; Sentences</h3><p class="rlede">A growing sequence of living literature, narration and writing for grades 6–8.</p><div class="rot-row on"><span class="ry">First course</span><span><span class="rn">A Place to Belong</span> &nbsp;<span class="rt">A Place to Hang the Moon · Number the Stars</span></span></div><p class="rlede">Additional middle-school courses are in development.</p></div><h2 class="ds-heading">For Parents &amp; Teachers</h2><a class="feature" id="teaching-ebook" href="/the-sentence-they-bring-back.html"><div><span class="f-badge">Coming soon</span><h2>The Sentence They Bring Back</h2><p>A practical guide to narration, attentive reading and helping children write in their own voices. By Kim Prieto.</p></div><div class="f-buy"><span class="f-price">$19<small>proposed ebook launch price</small></span><span class="f-cta">Explore the ebook &rarr;</span></div></a><h2 class="ds-heading" id="journals">Planners &amp; Journals</h2>
+<a class="feature" id="school-year-co-op" href="https://payhip.com/b/kTe1O"><div><h3>School-year classroom license</h3><p>Teach the same rich literature and writing foundations in a classroom format: timed teacher plans, presentations, student handouts, pair-share and whole-class discussion. One teacher and one class for the school year.</p></div><div class="f-buy"><span class="f-price">$325 upfront</span><p>or $39/month for 9 months ($351&nbsp;total)</p><span class="f-cta">Choose a license →</span></div></a>
+<h2 class="ds-heading">High School · The Rotation</h2><div class="rotation"><p class="rlede">Six years of living literature, each built around one question. Families join wherever they are &mdash; the years do not have to be taken in order.</p><div class="rot-row on"><span class="ry">Foundational</span><span><span class="rn">The Art of Grace</span><span class="rt">The Scarlet Letter &middot; All Creatures Great and Small</span></span></div><div class="rot-row on"><span class="ry">Year One</span><span><span class="rn">The Art of Tragedy</span><span class="rt">Macbeth &middot; Wuthering Heights</span></span></div><div class="rot-row on"><span class="ry">Year Two</span><span><span class="rn">The Art of Attention</span><span class="rt">Poetry &amp; The Old Man and the Sea &middot; A Midsummer Night&rsquo;s Dream</span></span></div><div class="rot-row"><span class="ry">Year Three</span><span><span class="rn">The Art of Story</span><span class="rt">The Odyssey &middot; Canterbury Tales &amp; Short Stories</span></span></div><div class="rot-row"><span class="ry">Year Four</span><span><span class="rn">The Art of Wit</span><span class="rt">Much Ado About Nothing &middot; Poetry Mini &amp; Pride and Prejudice</span></span></div><div class="rot-row"><span class="ry">Year Five</span><span><span class="rn">The Art of Integrity</span><span class="rt">Jekyll &amp; Hyde &middot; Jane Eyre</span></span></div></div>
+<h2 class="ds-heading" id="middle-school">Middle School · The Arc</h2><div class="rotation"><h3>Living Stories &amp; Sentences</h3><p class="rlede">A growing sequence of living literature, narration and writing for grades 6–8.</p><div class="rot-row on"><span class="ry">First course</span><span><span class="rn">A Place to Belong</span><span class="rt">A Place to Hang the Moon · Number the Stars</span></span></div><p class="rlede">Additional middle-school courses are in development.</p></div><h2 class="ds-heading">For Parents &amp; Teachers</h2><a class="feature" id="teaching-ebook" href="/the-sentence-they-bring-back.html"><div><span class="f-badge">Coming soon</span><h2>The Sentence They Bring Back</h2><p>A practical guide to narration, attentive reading and helping children write in their own voices. By Kim Prieto.</p></div><div class="f-buy"><span class="f-price">$19<small>proposed ebook launch price</small></span><span class="f-cta">Explore the ebook &rarr;</span></div></a><h2 class="ds-heading" id="journals">Planners &amp; Journals</h2>
 <div class="journal-welcome"><img src="/journal-still-life.webp" width="720" height="480" loading="lazy" alt=""><p>Plan the days ahead. Keep a line from a favorite book, a flower from a morning walk, or a thought worth returning to.</p></div><div class="grid journal-pair"><a class="product" href="https://tend-ds.netlify.app"><div class="shot logo"><img src="images/tend_logo-rounded-512.png" alt="Tend" loading="lazy"></div><div class="body"><div class="tier">Companion &middot; The Planner App</div><h3>Tend</h3><p class="desc">A gentle daily rhythm for Charlotte Mason families &mdash; six-block days, habit keeping, an evening close, and the Lantern to help you switch tasks.</p><div class="foot"><span class="price">Free 14-day trial</span><span class="go">Open Tend &rarr;</span></div></div></a><a class="product is-soon" aria-disabled="true"><div class="shot"><img src="images/preview-journal-commonplace.jpg" alt="Commonplace &amp; Nature Journal" loading="lazy"></div><div class="body"><div class="tier">Companion &middot; All Ages</div><h3>Commonplace &amp; Nature Journal</h3><p class="desc"><em>Consider the Lilies</em> &mdash; a printable journal for keeping the lines worth remembering.</p><div class="foot"><span class="price tbd">Printable PDF · $7 at launch</span><span class="go soon-btn">Coming soon</span></div></div></a></div>
 </div></div></section>
 <script src="/nav.js?v=4"></script>
