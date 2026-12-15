@@ -102,7 +102,7 @@ h1,h2,h3{font-family:var(--display);font-weight:600;color:var(--ink);line-height
  #reading-room .rr-grid .rr-book:last-child:nth-child(odd){grid-column:1/-1;width:calc((100% - var(--gap))/2);justify-self:center}
 }
 @media(max-width:640px){
- #rr-title span{display:block}
+ #rr-title{display:block;font-size:clamp(26px,7.5vw,32px)} #rr-title::before,#rr-title::after{display:none}
  .shop-collection .feature .f-cta{display:block;width:100%}
  .shop-collection .feature .f-buy{width:100%;max-width:none}
 }
@@ -118,7 +118,7 @@ h1,h2,h3{font-family:var(--display);font-weight:600;color:var(--ink);line-height
 <section class="rr-shelf" id="reading-room" aria-labelledby="rr-title">
     <div id="membership" style="text-align:center;margin:24px auto 32px">
       <span style="font:500 12px/1.5 var(--ds-sans);letter-spacing:.16em;text-transform:uppercase;color:#805823">Coming soon</span>
-      <h2 class="ds-heading" id="rr-title" style="margin-top:8px"><span>The Reading Room</span> Membership</h2>
+      <h2 class="ds-heading" id="rr-title" style="margin-top:8px">The Reading&nbsp;Room Membership</h2>
       <p class="ds-copy">Choose a book together and linger over the passages you love. Your family’s membership will include the full library of literary companions and <a href="#writing-table" style="color:#365758;text-decoration:underline">The Writing Table</a> for middle and high school.</p>
     </div>
     <h3 id="companions" style="text-align:center;scroll-margin-top:6rem;font:500 26px/1.25 var(--ds-display);color:#264d4e;margin:0 0 8px">Individual Book Companions</h3>
