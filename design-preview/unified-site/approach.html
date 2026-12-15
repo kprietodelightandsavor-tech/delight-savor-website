@@ -14,31 +14,34 @@
   .pull cite{display:block;font-family:var(--sans);font-style:normal;font-size:14px;color:var(--ink-soft);margin-top:var(--s3)}
   .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:var(--s4)}
   .chips span{font-family:var(--sans);font-size:14.5px;color:var(--teal-deep);background:var(--paper-warm);border:1px solid var(--rule);padding:8px 14px;border-radius:999px}
-  .moves{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s5);margin-top:var(--s5)}
-  .move{text-align:center}
-  .move img{height:120px;width:auto;margin:0 auto var(--s3);object-fit:contain}
-  .move h3{font-size:20px}
-  .move p{font-size:17.5px;color:var(--ink-soft);line-height:1.45;margin-top:4px}
+  /* the student's week: three steps */
+  .rhythm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s5);margin-top:var(--s5)}
+  .step{text-align:center;padding:var(--s5) var(--s4);border-top:2px solid var(--teal)}
+  .step .mark{height:110px;display:flex;align-items:center;justify-content:center;margin-bottom:var(--s3)}
+  .step .mark img{max-height:110px;width:auto}
+  .step .mark .ic{width:52px;height:52px}
+  .step h3{font-size:22px}
+  .step p{font-size:17.5px;color:var(--ink-soft);line-height:1.45;margin-top:6px}
+  .step .inside{display:inline-flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:10px;font-family:var(--sans);font-size:14px;color:var(--teal-deep)}
+  .step .inside i{font-style:normal;color:var(--gold)}
+  /* the teacher's lens: small, beneath */
+  .lens{margin-top:var(--s6);padding:var(--s5);border:1px solid var(--rule);border-radius:var(--radius);background:var(--paper-warm);display:grid;grid-template-columns:1fr auto;gap:var(--s5);align-items:center}
+  .lens .three{display:flex;gap:var(--s5);align-items:flex-end}
+  .lens .three div{text-align:center;font-family:var(--sans);font-size:14px;color:var(--teal-deep)}
+  .lens .three img{height:72px;width:auto;margin:0 auto 6px}
+  .lens p{font-size:17.5px;color:var(--ink-soft);line-height:1.5;margin-top:4px}
   .sig{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s5);margin-top:var(--s5)}
   .sig .card{display:flex;flex-direction:column;gap:var(--s3)}
   .sig .mark{height:64px;display:flex;align-items:center}
   .sig .mark img{max-height:64px;width:auto}
   .sig p{font-size:18px;color:var(--ink-soft);line-height:1.5}
-  .sig details{margin-top:auto}
-  .sig summary{cursor:pointer;font-family:var(--sans);font-size:14.5px;font-weight:500;color:var(--teal);min-height:44px;display:flex;align-items:center;gap:6px;list-style:none}
-  .sig summary::-webkit-details-marker{display:none}
-  .sig summary .ic{width:16px;height:16px;transition:transform .2s}
-  .sig details[open] summary .ic{transform:rotate(90deg)}
-  .sig details p{font-size:17px;margin-top:4px}
-  .rungs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-family:var(--sans);font-size:14px;color:var(--teal-deep)}
-  .rungs i{font-style:normal;color:var(--ochre)}
-  .week{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:var(--s5);counter-reset:s}
-  .week li{padding:var(--s4) var(--s4) var(--s4) 0;border-top:2px solid var(--teal);position:relative}
-  .week li.opt-step{border-top-style:dashed;border-top-color:var(--rule-strong)}
-  .week li::before{counter-increment:s;content:counter(s);font-family:var(--display);font-size:15px;color:var(--ochre-text);display:block;margin-bottom:4px}
-  .week h3{font-size:19px}
-  .week p{font-size:16.5px;color:var(--ink-soft);line-height:1.45;margin-top:4px}
-  .week .req,.week .opt{display:block;margin-top:8px}
+  /* a sample week: four headings */
+  .week{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s5);margin-top:var(--s5)}
+  .week li{border-top:2px solid var(--teal);padding-top:var(--s4)}
+  .week li:nth-child(n+2){border-top-color:var(--rule-strong)}
+  .week h3{font-size:20px}
+  .week p{font-size:17px;color:var(--ink-soft);line-height:1.45;margin-top:6px}
+  .week .ic{width:26px;height:26px;margin-bottom:8px}
   .feast{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s4);margin-top:var(--s5)}
   .feast div{border-top:1px solid var(--rule-strong);padding-top:var(--s3)}
   .feast b{font-family:var(--sans);font-weight:500;font-size:15px;color:var(--teal);display:block}
@@ -51,9 +54,10 @@
   .bookend p em{color:var(--teal)}
   @media (max-width:820px){
     .hero{grid-template-columns:1fr;gap:var(--s4)} .hero .art{order:-1;max-width:180px}
-    .moves{grid-template-columns:repeat(2,minmax(0,1fr))} .move img{height:84px}
+    .rhythm{grid-template-columns:1fr} .step{padding:var(--s4) 0}
+    .lens{grid-template-columns:1fr} .lens .three{justify-content:center}
     .sig{grid-template-columns:1fr}
-    .week{grid-template-columns:1fr} .week li{padding:var(--s3) 0 var(--s3) var(--s5);border-top:0;border-left:2px solid var(--teal)} .week li.opt-step{border-left-style:dashed;border-left-color:var(--rule-strong)}
+    .week{grid-template-columns:1fr}
     .feast{grid-template-columns:1fr 1fr}
   }
 </style>
@@ -70,7 +74,6 @@
     <img class="art" src="art/tn-chickadee.webp" alt="">
   </div>
 
-  <!-- 1 · Philosophy -->
   <section class="prose center" style="text-align:left">
     <h2>Our philosophy</h2>
     <p>Charlotte Mason believed a great book is a <em>feast</em>. Children deserve whole, unabridged texts, and narration, the commonplace book and close attention form readers from the inside out.</p>
@@ -79,34 +82,41 @@
 
   <p class="pull">&ldquo;Education is the science of relations.&rdquo;<cite>Charlotte Mason</cite></p>
 
-  <!-- 2 · Science of Relations -->
   <section class="prose center" style="text-align:left">
     <h2>The Science of Relations</h2>
     <p>Mason taught that a child grows by forming living relationships: with books, with nature, with ideas, with God and with other people. Every part of a Delight &amp; Savor week is built to make one of those connections real.</p>
   </section>
 
-  <!-- 3 · Living books -->
   <section class="prose center" style="text-align:left">
     <h2>Living books, read whole</h2>
     <p>We never use excerpts or abridgements. Each year centers on a few great works, read slowly from first page to last.</p>
     <div class="chips"><span>Whole, living books</span><span>Short, unhurried lessons</span><span>Nature study</span><span>Recitation</span><span>The Great Conversation</span><span>Formation over performance</span></div>
   </section>
 
-  <!-- 4 · Narration & commonplace: the four moves, with her color illustrations (shown once, here) -->
+  <!-- The student's week, then the teacher's lens, kept apart -->
   <section>
     <div class="prose center" style="text-align:center">
-      <h2>Narration and the commonplace book</h2>
-      <p class="muted">Students tell back what they read, then look closely in four gentle moves. What becomes theirs goes into the commonplace book.</p>
+      <h2>How a student reads here</h2>
+      <p class="muted">The same three movements, every week.</p>
     </div>
-    <div class="moves">
-      <div class="move"><img src="art/method-acorn-color.png" alt=""><h3>Find It</h3><p>Notice what stands out.</p></div>
-      <div class="move"><img src="art/method-leaf-color.png" alt=""><h3>Follow It</h3><p>Trace how it grows through the book.</p></div>
-      <div class="move"><img src="art/method-oak-color.png" alt=""><h3>Frame It</h3><p>Say what it means and why it matters.</p></div>
-      <div class="move"><img src="art/method-book-color.png" alt=""><h3>Keep It</h3><p>Copy the line that became yours.</p></div>
+    <div class="rhythm">
+      <div class="step"><div class="mark"><svg class="ic" aria-hidden="true"><use href="ds-icons.svg#i-discussion"/></svg></div><h3>Read &amp; Narrate</h3><p>Read a living book a little at a time, then tell it back in your own words.</p></div>
+      <div class="step"><div class="mark"><svg class="ic" aria-hidden="true"><use href="ds-icons.svg#i-look"/></svg></div><h3>Look Closely</h3><p>Stay with one passage and see more in it.</p><div class="inside">Notice <i>·</i> Wonder <i>·</i> Connect</div></div>
+      <div class="step"><div class="mark"><img src="art/method-book-color.png" alt=""></div><h3>Keep It</h3><p>Copy the line that became yours into the commonplace book.</p></div>
+    </div>
+    <div class="lens">
+      <div>
+        <h3>For the teacher: the lens we use to guide Look Closely</h3>
+        <p>Three gentle questions you hold while a student looks: find the thing worth noticing, follow where it goes, and frame what it means. The student does not need to learn the names; they feel the questions.</p>
+      </div>
+      <div class="three">
+        <div><img src="art/method-acorn-color.png" alt="">Find It</div>
+        <div><img src="art/method-leaf-color.png" alt="">Follow It</div>
+        <div><img src="art/method-oak-color.png" alt="">Frame It</div>
+      </div>
     </div>
   </section>
 
-  <!-- 5 · Signature methods -->
   <section>
     <div class="prose center" style="text-align:center">
       <h2>Four signature methods</h2>
@@ -116,49 +126,37 @@
       <div class="card">
         <div class="mark"><svg class="ic lg" aria-hidden="true" style="width:44px;height:44px"><use href="ds-icons.svg#i-writing"/></svg></div>
         <h3>The Writing Ladder</h3>
-        <p>Writing grows one rung at a time, from a single honest observation to a full composition.</p>
-        <details><summary><svg class="ic" aria-hidden="true"><use href="ds-icons.svg#i-chevron"/></svg>The five rungs</summary>
-          <div class="rungs" style="margin-top:6px">Notice <i>›</i> Claim <i>›</i> Evidence <i>›</i> Insight <i>›</i> Why it matters</div>
-          <p>Guided practice first, then in a group, then alone.</p></details>
+        <p>Writing grows one rung at a time, from a single honest observation to a full composition. Guided practice first, then in a group, then alone.</p>
       </div>
       <div class="card">
         <div class="mark"><img src="literary-conversation-signature.svg" alt="" style="max-height:72px"></div>
         <h3>A Literary Conversation</h3>
-        <p>Two works, side by side, for five to eight minutes. Students see that great books are still talking to each other, and to us.</p>
-        <details><summary><svg class="ic" aria-hidden="true"><use href="ds-icons.svg#i-chevron"/></svg>How it works</summary>
-          <p>A short passage, an open question or two, and no homework or grade. We use one only where a connection arises naturally.</p></details>
+        <p>Two works, side by side, for five to eight minutes. Students see that great books are still talking to each other, and to us. No homework, no grade.</p>
       </div>
       <div class="card">
         <div class="mark"><svg class="ic lg" aria-hidden="true" style="width:44px;height:44px"><use href="ds-icons.svg#i-look"/></svg></div>
         <h3>The Relation Study</h3>
-        <p>Students make something beside the reading: a poem, a sailor&rsquo;s knot, a watercolor, a map of the book&rsquo;s world.</p>
-        <details><summary><svg class="ic" aria-hidden="true"><use href="ds-icons.svg#i-chevron"/></svg>Why we do it</summary>
-          <p>It is where a relation becomes real in the hands, and now and then where a student finds a craft they love.</p></details>
+        <p>Students make something beside the reading: a poem, a sailor&rsquo;s knot, a watercolor, a map of the book&rsquo;s world. A relation becomes real in the hands.</p>
       </div>
       <div class="card">
         <div class="mark"><img src="art/woven-thread-blue.png" alt="" style="max-height:34px"></div>
         <h3>Follow the Thread &amp; the Quilt</h3>
         <p>Each term gathers to one question, carried into a thesis, a composition, a presentation, and a painted square for the class quilt.</p>
-        <details><summary><svg class="ic" aria-hidden="true"><use href="ds-icons.svg#i-chevron"/></svg>What students make</summary>
-          <p>The squares join into one quilt: the Science of Relations as something you can hold.</p></details>
       </div>
     </div>
   </section>
 
-  <!-- 6 · Sample weekly rhythm -->
   <section>
     <h2>A sample week</h2>
-    <p class="muted prose">The same quiet rhythm every week, so once you have taught one course you know them all. A solid line is a core step; a dashed line is optional.</p>
+    <p class="muted prose">Four parts, in the same order every week, so once you have taught one course you know them all.</p>
     <ol class="week">
-      <li><h3>Read</h3><p>A living book, a little at a time.</p><span class="req">Core</span></li>
-      <li><h3>Narrate</h3><p>Tell it back, aloud or in writing.</p><span class="req">Core</span></li>
-      <li><h3>Look closely</h3><p>Find It · Follow It · Frame It · Keep It.</p><span class="req">Core</span></li>
-      <li><h3>The writing lesson</h3><p>One rung of the Writing Ladder.</p><span class="req">Core</span></li>
-      <li class="opt-step"><h3>Relations &amp; conversation</h3><p>The Relation Study, or a Literary Conversation if time allows.</p><span class="opt">Optional</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="ds-icons.svg#i-approach"/></svg><h3>The Heart of the Lesson</h3><p>Read &amp; Narrate, Look Closely, Keep It.</p></li>
+      <li><svg class="ic" aria-hidden="true"><use href="ds-icons.svg#i-conversation"/></svg><h3>Going Deeper</h3><p>Literary Conversations and Relation Studies.</p></li>
+      <li><svg class="ic" aria-hidden="true"><use href="ds-icons.svg#i-writing"/></svg><h3>The Writing Table</h3><p>Writing instruction and composition, as scheduled.</p></li>
+      <li><svg class="ic" aria-hidden="true"><use href="ds-icons.svg#i-honors"/></svg><h3>Further Study</h3><p>Honors and enrichment.</p></li>
     </ol>
   </section>
 
-  <!-- 7 · The feast of subjects -->
   <section>
     <h2>More than a literature class</h2>
     <div class="feast">
@@ -169,7 +167,6 @@
     </div>
   </section>
 
-  <!-- 8 · Invitation (replaces the duplicate six course cards) -->
   <section class="invite">
     <p class="page-q">Ready for the next question?</p>
     <h2>Which course should we choose?</h2>

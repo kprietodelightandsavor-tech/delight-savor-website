@@ -11,7 +11,7 @@ window.DS_COURSES = [
     spring:{t:'All Creatures Great and Small', a:'Herriot', c:MARGIN_LIVE+'/assets/cover-all-creatures.jpg'},
     writing:'The analytical essay each semester; the teaching presentation with three MLA annotated bibliographies.',
     connections:'Scripture on grace, law and judgment · Kierkegaard · Wendell Berry · feminist criticism · Bonhoeffer',
-    status:{kind:'works', label:'In the Works', confirm:true} },
+    status:{kind:'works', label:'In the Works'} },
   { key:'tragedy', level:'hs', order:'Year one', credit:true, accent:'#7A3B3B',
     title:'The Art of Tragedy', emphasis:'Tragic heroes and antiheroes, fifteen weeks each term.',
     question:'What happens when desire goes wrong, when ambition and love consume a person from the inside out?',
@@ -43,7 +43,7 @@ window.DS_COURSES = [
     spring:{t:'Pride and Prejudice', a:'Austen, with a short poetry unit', c:MARGIN_LIVE+'/assets/cover-pride-prejudice.jpg'},
     writing:'The analytical essay each semester; the teaching presentation with three MLA annotated bibliographies.',
     connections:'Austen as moral philosopher · Aristotle on comedy · Proverbs on the wise and the foolish',
-    status:{kind:'works', label:'In the Works', confirm:true} },
+    status:{kind:'works', label:'In the Works · provisional books'} },
   { key:'integrity', level:'hs', order:'Year five', credit:true, accent:'#4C5D66',
     title:'The Art of Integrity', emphasis:'The divided self, and the refusal to compromise.',
     question:'Who are you when no one is watching?',
@@ -51,7 +51,7 @@ window.DS_COURSES = [
     spring:{t:'Jane Eyre', a:'Charlotte Brontë', c:MARGIN_LIVE+'/assets/cover-jane-eyre.jpg'},
     writing:'The analytical essay each semester; the teaching presentation with three MLA annotated bibliographies.',
     connections:'Conrad, Kafka, Tolstoy and Gilman on the divided and the whole self',
-    status:{kind:'works', label:'In the Works', confirm:true} },
+    status:{kind:'works', label:'In the Works · provisional books'} },
   { key:'belong', level:'ms', order:'Grades 6–8 · a gentle year', accent:'#5C7049',
     title:'A Place to Belong', emphasis:'Copywork, narration, nature study and the habits of good writing.',
     question:'How do we learn to notice, and to say what we see?',
@@ -69,11 +69,11 @@ window.DS_COURSES = [
     status:{kind:'open', label:'Available Now', confirm:true}, href:'#' }
 ];
 window.DS_COMPANIONS = [
-  {slug:'penderwicks', t:'The Penderwicks', a:'Jeanne Birdsall', c:MARGIN_LIVE+'/library/covers/penderwicks.jpg', w:'9 weeks', sample:MARGIN_LIVE+'/reading-room-samples/penderwicks-week-1.html', status:{kind:'open',label:'Available Now',confirm:true}},
-  {slug:'a-place-to-hang-the-moon', t:'A Place to Hang the Moon', a:'Kate Albus', c:MARGIN_LIVE+'/library/covers/a-place-to-hang-the-moon.jpg', w:'10 weeks', sample:MARGIN_LIVE+'/reading-room-samples/a-place-to-hang-the-moon-week-1.html', status:{kind:'open',label:'Available Now',confirm:true}},
-  {slug:'the-old-man-and-the-sea', t:'The Old Man and the Sea', a:'Ernest Hemingway', c:MARGIN_LIVE+'/library/covers/the-old-man-and-the-sea.jpg', w:'10 weeks', sample:MARGIN_LIVE+'/reading-room-samples/the-old-man-and-the-sea-week-1.html', status:{kind:'open',label:'Available Now',confirm:true}},
-  {slug:'a-midsummer-nights-dream', t:'A Midsummer Night’s Dream', a:'Shakespeare', c:MARGIN_LIVE+'/library/covers/a-midsummer-nights-dream.jpg', w:'10 weeks', sample:MARGIN_LIVE+'/reading-room-samples/midsummer-love-transforming-eye.html', status:{kind:'soon',label:'Coming Soon',confirm:true}},
-  {slug:'of-mice-and-men', t:'Of Mice and Men', a:'John Steinbeck', c:MARGIN_LIVE+'/library/covers/of-mice-and-men.jpg', w:'6 weeks', sample:'https://delightandsavor.com/samples/of-mice-and-men-week-one.pdf', status:{kind:'open',label:'Available Now',confirm:true}}
+  {slug:'penderwicks', t:'The Penderwicks', a:'Jeanne Birdsall', c:MARGIN_LIVE+'/library/covers/penderwicks.jpg', w:'9 weeks', who:'Family read-aloud or independent readers', sample:MARGIN_LIVE+'/reading-room-samples/penderwicks-week-1.html', status:{kind:'open',label:'Available Now',confirm:true}},
+  {slug:'a-place-to-hang-the-moon', t:'A Place to Hang the Moon', a:'Kate Albus', c:MARGIN_LIVE+'/library/covers/a-place-to-hang-the-moon.jpg', w:'10 weeks', who:'Middle school readers (grades 6–8), read aloud together or independently', sample:MARGIN_LIVE+'/reading-room-samples/a-place-to-hang-the-moon-week-1.html', status:{kind:'open',label:'Available Now',confirm:true}},
+  {slug:'the-old-man-and-the-sea', t:'The Old Man and the Sea', a:'Ernest Hemingway', c:MARGIN_LIVE+'/library/covers/the-old-man-and-the-sea.jpg', w:'10 weeks', who:'High school readers, at home or independently', sample:MARGIN_LIVE+'/reading-room-samples/the-old-man-and-the-sea-week-1.html', status:{kind:'open',label:'Available Now',confirm:true}},
+  {slug:'a-midsummer-nights-dream', t:'A Midsummer Night’s Dream', a:'Shakespeare', c:MARGIN_LIVE+'/library/covers/a-midsummer-nights-dream.jpg', w:'10 weeks', who:'Family read-aloud or independent readers, approximately grades 7–12', sample:MARGIN_LIVE+'/reading-room-samples/midsummer-love-transforming-eye.html', status:{kind:'soon',label:'Coming Soon',confirm:true}},
+  {slug:'of-mice-and-men', t:'Of Mice and Men', a:'John Steinbeck', c:MARGIN_LIVE+'/library/covers/of-mice-and-men.jpg', w:'6 weeks', who:'Grades 8–11, self-paced', sample:'https://delightandsavor.com/samples/of-mice-and-men-week-one.pdf', status:{kind:'open',label:'Available Now',confirm:true}}
 ];
 /* One badge drawing, used by every page. */
 window.dsBadge = function (s) {
