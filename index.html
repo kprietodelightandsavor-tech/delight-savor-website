@@ -460,7 +460,17 @@
   <script src="/reveal.js"></script>
 <link rel="stylesheet" href="/lesson-rhythm.css?v=2">
 
-</head>
+<style>
+.winter-feature{box-sizing:border-box;max-width:850px;margin:2.25rem auto 3rem;padding:clamp(1.15rem,4vw,2rem);display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:clamp(1.25rem,4vw,2.5rem);align-items:center;text-align:left;background:#eeeae1;border:1px solid #d5c9b5;scroll-margin-top:6rem;color:#365758}
+.winter-feature img{display:block;width:100%;height:auto;max-width:190px;margin:auto;box-shadow:0 5px 15px #302b2222;border-radius:2px}
+.winter-feature .winter-kicker{font:600 .78rem/1.5 var(--ds-sans, Lato, sans-serif);letter-spacing:.07em;text-transform:uppercase;color:#795425;margin:0 0 .45rem}
+.winter-feature h2{font:500 clamp(1.75rem,4vw,2.4rem)/1.15 var(--ds-display, "Playfair Display", serif);margin:0 0 .65rem;color:#365758}
+.winter-feature .winter-description{font:400 1.15rem/1.5 var(--ds-body, "Cormorant Garamond", Georgia, serif);color:#49463f;margin:0 0 .9rem}
+.winter-feature .winter-link{display:inline-block;font:600 .9rem/1.4 var(--ds-sans,Lato,sans-serif);background:#416465;color:#fff;border-radius:5px;padding:.75rem 1rem;text-decoration:none;text-align:center;max-width:100%;white-space:normal}
+.winter-feature .winter-link:hover{background:#284849}.winter-feature .winter-link:focus-visible{outline:3px solid #795425;outline-offset:3px}
+.winter-feature .winter-status{font:400 .82rem/1.45 var(--ds-sans,Lato,sans-serif);color:#615447;margin:.65rem 0 0}
+@media(max-width:540px){.winter-feature{grid-template-columns:1fr;gap:1rem;margin:1.5rem auto 2rem;text-align:center}.winter-feature img{width:48%;max-width:160px}.winter-feature .winter-description{font-size:1.05rem}}
+</style></head>
 <body>
 
 <!-- HEADER: drawn by nav.js (the six doors, the phone bar); the page keeps its own footer -->
@@ -520,6 +530,7 @@
 
 
 <!-- Editorial pause: one photograph between the idea and the shelf. -->
+<div style="padding-inline:clamp(1rem,4vw,2rem)"><section class="winter-feature" id="keeping-winter" aria-labelledby="winter-title"><img src="/images/keeping-winter-cover.jpg" width="576" height="680" alt="Keeping Winter book cover with snowy branches and gold accents" loading="lazy"><div><p class="winter-kicker">A Life of Attention · Coming soon</p><h2 id="winter-title">Keeping Winter</h2><p class="winter-description">A seasonal companion for making room for the things that nourish us. Six unhurried encounters with Scripture, literature, nature, art and commonplacing, to enjoy alone or alongside your children.</p><a class="winter-link" href="/samples/keeping-winter-excerpt.pdf">Try a free excerpt (PDF) <span aria-hidden="true">→</span></a><p class="winter-status">Full companion coming soon.</p></div></section></div>
 <section class="ds-pause" aria-label="From the ranch">
   <div class="ds-pause-inner">
     <figure>
