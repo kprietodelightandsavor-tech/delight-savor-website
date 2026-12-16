@@ -72,14 +72,24 @@
     }
   </style>
 <link rel="stylesheet" href="/shelf.css">
-</head>
+<style>
+#browse .book-choices{margin:26px 0;border-bottom:1px solid #cfbfaa}
+#browse .book-choice{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) auto;align-items:center;gap:32px;border-top:1px solid #cfbfaa;padding:24px 0;scroll-margin-top:7rem}
+#browse .book-choice small{font:500 12px/1.4 Jost,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:#785728}
+#browse .book-choice h3{font:500 clamp(21px,2.1vw,28px)/1.25 'Playfair Display',serif;color:#264d4e;margin:5px 0}
+#browse .book-choice span,#browse .book-choice a{font:400 16px/1.5 Jost,sans-serif;color:#415e5e}
+#browse .book-choice a{text-decoration:underline;text-underline-offset:5px;padding:10px 0}
+#browse .book-choice p,#browse .writing-note{font:500 20px/1.5 'Cormorant Garamond',serif;margin:0;text-wrap:pretty}
+#browse .writing-note{background:#e9eee5;margin:18px 0;padding:18px 24px;scroll-margin-top:7rem}
+@media(max-width:760px){#browse .book-choice{grid-template-columns:1fr;gap:9px;padding:18px 0}}
+</style></head>
 <body>
 
 <main id="browse">
   <div class="intro">
     <p class="page-q">Which course should I choose?</p>
     <h1>Curriculum</h1>
-    <p class="lede">Every course is built on whole books and the same quiet weekly rhythm. Start with your student&rsquo;s stage.</p>
+    <p class="lede">For a full year of English, start with your student’s stage. For a shorter study, choose a single book in The Reading Room. Teaching a group? Explore the co-op lessons.</p>
     <nav class="paths" aria-label="Jump to">
       <a href="#hs">High school · grades 9&ndash;12</a>
       <a href="#ms">Middle school · grades 6&ndash;8</a>
@@ -90,9 +100,10 @@
 
   <section id="hs">
     <div class="level-head">
-      <h2 style="margin:0">High school: the six &ldquo;Art of&rdquo; years</h2>
+      <h2 style="margin:0">High school · Six years of literature</h2>
       <span class="label">Each year is one full English credit · start in any year</span>
     </div>
+    <p class="muted prose">For a reader drawn to poetry and close observation, start with <a href="#attention">The Art of Attention</a>. For one who loves debating a character’s choices, try <a href="#tragedy">The Art of Tragedy</a>.</p>
     <div id="list-hs"></div>
   </section>
 
@@ -140,44 +151,18 @@
     <div class="ms" id="list-ms"></div>
   </section>
 
-  <section id="reading-room"><div class="ds-welcome"><div><small>Delight &amp; Savor</small><h2>The Reading Room</h2><p>Choose a story to share. Each companion offers a few weeks of reading, conversation, and optional writing together.</p></div><img src="/reading-nook.webp" width="1100" height="733" alt=""></div><p class="ds-heading">Explore the companions</p><div class="rr-grid">
-      <article class="rr-book">
-        <a href="https://payhip.com/preview/yjNfG" aria-label="Preview the first week of The Penderwicks"><span class="ds-ledge"><img class="cover" src="https://margin.delightandsavor.com/library/covers/penderwicks.jpg" alt="" loading="lazy" width="600" height="900"></span></a>
-        <p class="rr-meta">Novel study · Middle school · 9 weeks</p><h3>The Penderwicks</h3>
-        <p class="rr-author">Jeanne Birdsall</p><p class="rr-desc">Four sisters spend a summer at Arundel. Notice what each sister sees in Jeffrey that the adults miss.</p>
-        <div class="rr-links"><a href="https://payhip.com/preview/yjNfG" aria-label="Free Week One PDF for The Penderwicks">Free Week One PDF</a>
-        <a href="/shop#the-penderwicks" aria-label="Buy the full PDF of The Penderwicks in the Shop">Full PDF in the Shop</a></div>
-      </article>
-      <article class="rr-book">
-        <a href="https://margin.delightandsavor.com/reading-room-samples/a-place-to-hang-the-moon-opening.pdf" aria-label="Preview the first week of A Place to Hang the Moon"><span class="ds-ledge"><img class="cover" src="/moon-companion.jpg" alt="" loading="lazy" width="600" height="900"></span></a>
-        <p class="rr-meta">Novel study · Middle school · 10 weeks</p><h3>A Place to Hang the Moon</h3>
-        <p class="rr-author">Kate Albus</p><p class="rr-desc">A printable literary guide for reading and conversation at home, for the novel by Kate Albus.</p>
-        <div class="rr-links"><a href="https://margin.delightandsavor.com/reading-room-samples/a-place-to-hang-the-moon-opening.pdf" aria-label="Free opening PDF for A Place to Hang the Moon">Free opening PDF</a>
-        <a href="/shop#a-place-to-hang-the-moon" aria-label="Buy the printable PDF of A Place to Hang the Moon in the Shop">Full PDF in the Shop</a></div>
-      </article>
-      <article class="rr-book">
-        <a href="https://margin.delightandsavor.com/reading-room-samples/the-old-man-and-the-sea-week-1.pdf" aria-label="Preview the first week of The Old Man and the Sea"><span class="ds-ledge"><img class="cover" src="https://margin.delightandsavor.com/library/covers/the-old-man-and-the-sea.jpg" alt="" loading="lazy" width="600" height="900"></span></a>
-        <p class="rr-meta">Novel study · High school · 10 weeks</p><h3>The Old Man and the Sea</h3>
-        <p class="rr-author">Ernest Hemingway</p><p class="rr-desc">Begin with Whitman&rsquo;s night sky, then follow Santiago out to sea. What does he notice when he is alone?</p>
-        <div class="rr-links"><a href="https://margin.delightandsavor.com/reading-room-samples/the-old-man-and-the-sea-week-1.pdf" aria-label="Free Week One PDF for The Old Man and the Sea">Free Week One PDF</a>
-        <a href="/shop#the-old-man-and-the-sea" aria-label="Buy the full PDF of The Old Man and the Sea in the Shop">Full PDF in the Shop</a></div>
-      </article>
-      <article class="rr-book">
-        <a href="https://payhip.com/preview/qwchb" aria-label="Preview the first week of A Midsummer Night’s Dream"><span class="ds-ledge"><img class="cover" src="https://margin.delightandsavor.com/library/covers/a-midsummer-nights-dream.jpg" alt="" loading="lazy" width="600" height="900"></span></a>
-        <p class="rr-meta">Play study · Middle &amp; high school · 10 weeks</p><h3>A Midsummer Night&rsquo;s Dream</h3>
-        <p class="rr-author">William Shakespeare</p><p class="rr-desc">Meet the lovers, fairies, and players in a retelling. Then choose parts and read the woodland scenes aloud.</p>
-        <div class="rr-links"><a href="https://payhip.com/preview/qwchb" aria-label="Free Week One PDF for A Midsummer Night’s Dream">Free Week One PDF</a>
-        <a href="/shop#a-midsummer-nights-dream" aria-label="Buy the full PDF of A Midsummer Night’s Dream in the Shop">Full PDF in the Shop</a></div>
-      </article>
-      <article class="rr-book" id="of-mice-and-men">
-        <a href="/samples/of-mice-and-men-week-one.pdf" aria-label="Preview the first week of Of Mice and Men"><span class="ds-ledge"><img class="cover" src="/steinbeck-companion.jpg" alt="" loading="lazy" width="900" height="1350"></span></a>
-        <p class="rr-meta">Novel study · High school · 6 weeks</p><h3>Of Mice and Men</h3>
-        <p class="rr-author">John Steinbeck</p><p class="rr-desc">Follow George and Lennie&rsquo;s dream of a place of their own. How does its meaning change each time they tell the story?</p>
-        <div class="rr-links"><a href="/samples/of-mice-and-men-week-one.pdf" aria-label="Free Week One PDF for Of Mice and Men">Free Week One PDF</a>
-        <a href="/shop#of-mice-and-men" aria-label="Buy the full PDF of Of Mice and Men in the Shop">Full PDF in the Shop</a></div>
-      </article>
-    </div>
-  <aside class="ds-announcement" id="writing-table"><div><small>Coming Soon</small><h2>The Writing Table</h2></div><p>Good writing begins in attention. Our upcoming membership will include writing lessons for both middle school and high school.</p><img src="/desk.webp" alt="" width="600" height="400" loading="lazy"></aside></section>
+  <section id="reading-room">
+    <p class="page-q">One book at a time</p>
+    <h2>The Reading Room</h2>
+    <p class="lede">Which conversation would your family enjoy? Try a question together, then open a sample to see how a week unfolds.</p>
+    <div class="book-choices"><article id="the-penderwicks" class="book-choice"><div><small>Middle school · 9 weeks</small><h3>The Penderwicks</h3><span>Jeanne Birdsall</span></div><p>Who notices something about Jeffrey that the grown-ups miss? What do you notice about that sister in turn?</p><a href="https://payhip.com/preview/yjNfG" aria-label="Read a sample of The Penderwicks">Read a sample →</a></article>
+<article id="a-place-to-hang-the-moon" class="book-choice"><div><small>Middle school · 10 weeks</small><h3>A Place to Hang the Moon</h3><span>Kate Albus</span></div><p>When does a house begin to feel like home for the three children? Which small act of kindness makes the difference?</p><a href="https://margin.delightandsavor.com/reading-room-samples/a-place-to-hang-the-moon-opening.pdf" aria-label="Read a sample of A Place to Hang the Moon">Read a sample →</a></article>
+<article id="the-old-man-and-the-sea" class="book-choice"><div><small>High school · 10 weeks</small><h3>The Old Man and the Sea</h3><span>Ernest Hemingway</span></div><p>What does Santiago notice about the sea when he’s alone? Choose one detail that tells you something about him, too.</p><a href="https://margin.delightandsavor.com/reading-room-samples/the-old-man-and-the-sea-week-1.pdf" aria-label="Read a sample of The Old Man and the Sea">Read a sample →</a></article>
+<article id="a-midsummer-nights-dream" class="book-choice"><div><small>Middle &amp; high school · 10 weeks</small><h3>A Midsummer Night&rsquo;s Dream</h3><span>William Shakespeare</span></div><p>Read a woodland scene aloud twice, trading parts. Which line sounds funnier or kinder in another voice?</p><a href="https://payhip.com/preview/qwchb" aria-label="Read a sample of A Midsummer Night&rsquo;s Dream">Read a sample →</a></article>
+<article id="of-mice-and-men" class="book-choice"><div><small>High school · 6 weeks</small><h3>Of Mice and Men</h3><span>John Steinbeck</span></div><p>What changes each time George and Lennie tell the story of the place they hope to own?</p><a href="/samples/of-mice-and-men-week-one.pdf" aria-label="Read a sample of Of Mice and Men">Read a sample →</a></article></div>
+    <p id="writing-table" class="writing-note"><strong>The Writing Table</strong> · Coming soon with The Reading Room membership. Middle and high school writers will learn to develop an idea from a passage they’ve noticed.</p>
+    <a class="btn btn-quiet" href="/shop#membership">Explore membership and individual guides →</a>
+  </section>
   <section id="versions" aria-labelledby="coop-title">
     <div class="coop">
       <div>
