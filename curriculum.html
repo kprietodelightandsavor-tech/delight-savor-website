@@ -14,8 +14,16 @@
   <link rel="stylesheet" href="/ds-unified.css">
   <style>
     .intro{margin-top:var(--s7);max-width:760px}
-    .paths{display:flex;flex-wrap:wrap;gap:10px;margin-top:var(--s5)}
-    .paths a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--rule-strong);border-radius:999px;font-family:var(--sans);font-size:15px;color:var(--teal-deep);text-decoration:none;background:var(--paper-warm)}
+    .paths{position:static;height:auto;display:flex;flex-wrap:wrap;gap:10px;margin-top:var(--s5);padding:0;background:none;box-shadow:none;align-items:stretch}
+    .paths a{display:inline-flex;align-items:center;justify-content:center;gap:.35em;min-width:0;min-height:44px;padding:8px 16px;border:1px solid var(--rule-strong);border-radius:999px;font-family:var(--sans);font-size:15px;line-height:1.25;color:var(--teal-deep);text-decoration:none;background:var(--paper-warm);text-align:center}
+    .paths .path-grade{font-size:inherit}
+    @media (max-width:620px){
+      .paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+      .paths a{flex-direction:column;gap:2px;min-height:58px;padding:9px 6px;border-radius:12px;font-size:14px;overflow-wrap:anywhere}
+      .paths .path-grade{font-size:12px;color:var(--ink-soft)}
+      .paths .path-grade::before{content:none}
+    }
+    @media (min-width:621px){.paths .path-grade::before{content:"· "}}
     .paths a:hover{border-color:var(--teal)}
     .level-head{display:flex;align-items:baseline;justify-content:space-between;gap:var(--s4);flex-wrap:wrap;border-bottom:1px solid var(--rule-strong);padding-bottom:var(--s3);margin-bottom:var(--s5)}
     .level-head .label{font-size:15px}
@@ -128,10 +136,10 @@
     <h1>Curriculum</h1>
     <p class="lede">For a full year of English, start with your student’s stage. For a shorter study, choose a single book in The Reading Room. Teaching a group? Explore the co-op lessons.</p>
     <nav class="paths" aria-label="Jump to">
-      <a href="#hs">High school · grades 9&ndash;12</a>
-      <a href="#ms">Middle school · grades 6&ndash;8</a>
-      <a href="#reading-room">Reading Room companions</a>
-      <a href="#versions">Co-op classroom editions</a>
+      <a href="#hs"><span>High school</span><span class="path-grade">Grades 9&ndash;12</span></a>
+      <a href="#ms"><span>Middle school</span><span class="path-grade">Grades 6&ndash;8</span></a>
+      <a href="#reading-room">The Reading Room</a>
+      <a href="#versions">Co-op editions</a>
     </nav>
   </div>
 

@@ -19,16 +19,16 @@
   // The six doors of delightandsavor.com, in Kim's order. Four of them make the phone bar.
   const DOORS = [
     { key: 'home',       href: 'index.html',             label: 'Home' },
-    { key: 'approach',   href: 'philosophy.html',        label: 'Our Approach', icon: 'approach',   bar: true },
+    { key: 'approach',   href: 'philosophy.html',        label: 'Our Approach', barLabel: 'Approach', icon: 'approach',   bar: true },
     { key: 'curriculum', href: 'curriculum.html',        label: 'Curriculum',   icon: 'curriculum', bar: true },
     { key: 'about',      href: 'index.html#kim-heading', label: 'About' },
-    { key: 'samples',    href: 'free-samples.html',      label: 'Free Samples', icon: 'download',   bar: true },
+    { key: 'samples',    href: 'free-samples.html',      label: 'Free Samples', barLabel: 'Samples', icon: 'download',   bar: true },
     { key: 'shop',       href: 'Shop.html',              label: 'Shop',         icon: 'shop',       bar: true, cta: true }
   ];
   function current(d) { return d.key === ACTIVE ? ' class="active" aria-current="page"' : ''; }
   /* ── NAV HTML ── */
   const navHTML = `
-<nav>
+<nav class="ds-main-nav" aria-label="Primary navigation">
   <a href="index.html" class="nav-logo-wrap">
     <img src="images/web-app-manifest-192x192.png?v=2" alt="Delight &amp; Savor" class="nav-logo-img" />
     <div class="nav-logo-text">
@@ -41,15 +41,14 @@
       ? `<li><a href="${d.href}" class="nav-cta"${d.key === ACTIVE ? ' aria-current="page"' : ''}>${d.label}</a></li>`
       : `<li><a href="${d.href}"${current(d)}>${d.label}</a></li>`).join('\n    ')}
   </ul>
-  <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Open menu">
+  <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Open menu" aria-controls="mobile-nav" aria-expanded="false">
     <span></span><span></span><span></span>
   </button>
 </nav>
 <div class="mobile-nav" id="mobile-nav">
-  ${DOORS.filter(d => !d.cta).map(d => `<a href="${d.href}"${current(d)} onclick="toggleMenu()">${d.label}</a>`).join('\n  ')}
+  ${DOORS.filter(d => !d.cta).map(d => `<a href="${d.href}"${current(d)} onclick="toggleMenu()">${d.label}</a>${d.key === 'curriculum' ? '\n  <a href="/curriculum#reading-room" onclick="toggleMenu()">The Reading Room</a>\n  <a href="/shop#membership" onclick="toggleMenu()">Reading Room Membership</a>' : ''}`).join('\n  ')}
   <div class="mobile-divider"></div>
   <a href="teachers-notebook.html" onclick="toggleMenu()">Teacher&rsquo;s Notebook</a>
-  <a href="/curriculum#reading-room" onclick="toggleMenu()">Reading Room</a>
   <a href="faq.html" onclick="toggleMenu()">FAQ</a>
   <a href="journal.html" onclick="toggleMenu()">Journal</a>
   <a href="podcast.html" onclick="toggleMenu()">Podcast</a>
@@ -57,8 +56,8 @@
   <div class="mobile-divider"></div>
   <a href="Shop.html" class="mobile-cta" onclick="toggleMenu()">Shop &rarr;</a>
 </div>
-<nav class="tabbar" aria-label="Main">
-  ${DOORS.filter(d => d.bar).map(d => `<a href="${d.href}"${d.key === ACTIVE ? ' aria-current="page"' : ''}>${ic(d.icon)}<span>${d.label}</span></a>`).join('\n  ')}
+<nav class="tabbar" aria-label="Quick navigation">
+  ${DOORS.filter(d => d.bar).map(d => `<a href="${d.href}" aria-label="${d.label}"${d.key === ACTIVE ? ' aria-current="page"' : ''}>${ic(d.icon)}<span>${d.barLabel || d.label}</span></a>`).join('\n  ')}
 </nav>`;
  /* ── INJECT FAVICON + APPLE TOUCH ICON ── */
 [
@@ -73,10 +72,9 @@
 });
    /* ── NAV CSS ── */
   const navCSS = `
-    nav { background: var(--ds-paper); padding: 0 2rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; height: 68px; position: sticky; top: 0; z-index: 100; box-shadow: 0 1px 0 var(--ds-rule); }
+    .ds-main-nav { box-sizing: border-box; background: var(--ds-paper); padding: 0 2rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; height: 68px; position: sticky; top: 0; z-index: 100; box-shadow: 0 1px 0 var(--ds-rule); }
 
-    /* The bar rule above targets every <nav>; footers contain navs too.
-       Without this they inherit the 68px sticky paper bar. */
+    /* The site header is scoped so in-page navigation retains its natural height. */
     footer nav { background: none; padding: 0; display: block; height: auto;
       position: static; box-shadow: none; gap: 0; }
     .nav-logo-wrap { display: flex; align-items: center; gap: 0.65rem; text-decoration: none; flex: 0 0 auto; }
@@ -90,14 +88,15 @@
     .nav-links a.active { color: var(--ds-juniper); border-bottom-color: var(--ds-gold, #C49A4E); }
     .nav-cta { background: var(--ds-juniper); color: var(--ds-paper) !important; padding: 0 16px !important; min-height: 40px !important; border-radius: 6px; margin-left: 6px; }
     .nav-cta:hover { background: var(--ds-juniper-deep); }
-    .hamburger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 4px; }
+    .hamburger { display: none; flex-direction: column; align-items: center; justify-content: center; gap: 5px; background: none; border: none; cursor: pointer; padding: 4px; min-width: 44px; min-height: 44px; flex: none; }
     .hamburger span { display: block; width: 24px; height: 2px; background: var(--ds-juniper); border-radius: 2px; transition: all .25s; }
     .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
     .hamburger.open span:nth-child(2) { opacity: 0; }
     .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-    .mobile-nav { display: none; position: fixed; top: 68px; left: 0; right: 0; background: var(--ds-paper); border-top: 1px solid var(--ds-rule); padding: 1rem 2rem 1.5rem; z-index: 99; flex-direction: column; box-shadow: 0 8px 24px rgba(0,0,0,0.12); max-height: calc(100vh - 68px); max-height: calc(100dvh - 68px); overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+    .mobile-nav { display: none; position: fixed; top: 68px; left: 0; right: 0; background: var(--ds-paper); border-top: 1px solid var(--ds-rule); padding: 1rem 2rem 1.5rem; z-index: 99; flex-direction: column; box-shadow: 0 8px 24px rgba(0,0,0,0.12); box-sizing: border-box; bottom: var(--ds-phone-nav-space, 0px); overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
     .mobile-nav a { flex-shrink: 0; }
     body.menu-open { overflow: hidden; }
+    body.menu-open .ds-nav-shell { position: sticky; top: 0; z-index: 100; }
     .mobile-nav.open { display: flex; }
     .mobile-nav a { color: var(--ds-ink-soft); font-family: 'Jost', system-ui, sans-serif; font-size: 15px; font-weight: 500; padding: 0.85rem 0; border-bottom: 1px solid var(--ds-rule); transition: color 0.2s; text-decoration: none; }
     .mobile-nav a:last-child { border-bottom: none; }
@@ -107,15 +106,19 @@
     /* Below this the six doors no longer fit beside the logo; use the menu and the phone bar. */
     @media (max-width: 900px) { .nav-links { display: none; } .hamburger { display: flex; } }
     /* Very narrow phones: tighten the logo lockup so it never wraps against the menu button. */
-    @media (max-width: 400px) { nav { padding: 0 1rem; } .nav-logo-img { height: 32px; } .nav-logo-text { font-size: 0.9rem; } .nav-logo-text span { font-size: 0.632rem; letter-spacing: 0.07em; } }
+    @media (max-width: 400px) { .ds-main-nav { padding: 0 1rem; gap: .5rem; } .nav-logo-img { height: 32px; } .nav-logo-text { font-size: 0.9rem; } .nav-logo-text span { font-size: 0.632rem; letter-spacing: 0.07em; } }
 
     /* ── Phone bar: Our Approach · Curriculum · Free Samples · Shop ── */
     .tabbar { display: none; }
     .nav-ic { width: 24px; height: 24px; color: currentColor; --ic-accent: var(--ds-gold, #C49A4E); }
     @media (max-width: 820px) {
-      body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
-      .tabbar { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; position: fixed; left: 0; right: 0; bottom: 0; height: calc(64px + env(safe-area-inset-bottom)); padding: 0 0 env(safe-area-inset-bottom); background: var(--ds-paper); box-shadow: 0 -1px 0 var(--ds-rule); z-index: 98; top: auto; gap: 0; }
-      .tabbar a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-height: 44px; font-family: 'Jost', system-ui, sans-serif; font-size: 12.5px; font-weight: 500; color: var(--ds-ink-soft); text-decoration: none; position: relative; }
+      :root { --ds-phone-nav-space: calc(66px + env(safe-area-inset-bottom, 0px)); scroll-padding-bottom: calc(var(--ds-phone-nav-space) + 12px); }
+      body { padding-bottom: var(--ds-phone-nav-space); }
+      .tabbar { box-sizing: border-box; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); position: fixed; left: 0; right: 0; bottom: 0; height: var(--ds-phone-nav-space); padding: 0 max(4px,env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) max(4px,env(safe-area-inset-left,0px)); background: var(--ds-paper); box-shadow: 0 -1px 0 var(--ds-rule); z-index: 98; top: auto; gap: 0; }
+      .tabbar a { box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-width: 0; min-height: 44px; padding: 5px 2px; font-family: 'Jost', system-ui, sans-serif; font-size: clamp(11px,3.2vw,13px); font-weight: 500; line-height: 1.15; color: var(--ds-ink-soft); text-decoration: none; position: relative; text-align: center; }
+      .tabbar .nav-ic { width: 23px; height: 23px; flex: none; }
+      .tabbar a span { display: block; max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+      .tabbar a:focus-visible { outline-offset: -4px; }
       .tabbar a[aria-current="page"] { color: var(--ds-juniper); }
       .tabbar a[aria-current="page"]::before { content: ""; position: absolute; top: 0; left: 30%; right: 30%; height: 2px; background: var(--ds-gold, #C49A4E); border-radius: 2px; }
     }
@@ -223,6 +226,7 @@
   document.head.appendChild(style);
   /* ── INJECT NAV ── */
   const navWrap = document.createElement('div');
+  navWrap.className = 'ds-nav-shell';
   navWrap.innerHTML = navHTML;
   document.body.insertBefore(navWrap, document.body.firstChild);
   /* ── INJECT FOOTER (unless the page draws its own, as the home page does) ── */
@@ -232,22 +236,31 @@
     document.body.appendChild(footerWrap);
   }
   /* ── MOBILE MENU ── */
-  window.toggleMenu = function() {
+  function setMenu(open) {
     const btn = document.getElementById('hamburger');
-    const nav = document.getElementById('mobile-nav');
-    if (btn && nav) {
-      btn.classList.toggle('open');
-      nav.classList.toggle('open');
-      document.body.classList.toggle('menu-open', nav.classList.contains('open'));
-    }
+    const menu = document.getElementById('mobile-nav');
+    if (!btn || !menu) return;
+    btn.classList.toggle('open', open);
+    menu.classList.toggle('open', open);
+    document.body.classList.toggle('menu-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+  window.toggleMenu = function() {
+    setMenu(!document.body.classList.contains('menu-open'));
   };
   document.addEventListener('click', function(e) {
     const btn = document.getElementById('hamburger');
-    const nav = document.getElementById('mobile-nav');
-    if (nav && nav.classList.contains('open') && !nav.contains(e.target) && btn && !btn.contains(e.target)) {
-      btn.classList.remove('open');
-      nav.classList.remove('open');
-      document.body.classList.remove('menu-open');
+    const menu = document.getElementById('mobile-nav');
+    if (menu && menu.classList.contains('open') && !menu.contains(e.target) && btn && !btn.contains(e.target)) setMenu(false);
+  });
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && document.body.classList.contains('menu-open')) {
+      setMenu(false);
+      document.getElementById('hamburger').focus();
     }
+  });
+  window.addEventListener('resize', function() {
+    if (window.innerWidth > 900 && document.body.classList.contains('menu-open')) setMenu(false);
   });
 })();
