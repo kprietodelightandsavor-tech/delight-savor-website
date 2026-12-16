@@ -20,7 +20,7 @@ for(const [label,width,url] of cases){
  }else check(w.getComputedStyle(tabs).display==='none','desktop phone bar visible');
  const paths=d.querySelector('.paths');if(paths){
  const p=rect(paths);const pills=[...paths.querySelectorAll('a')];const hs=d.querySelector('#hs');check(w.getComputedStyle(paths).position==='static','selectors sticky');check(p.height>=paths.scrollHeight-1,'selectors overflow container');check(p.bottom<=rect(hs).top+1,'selectors overlap next section');
- for(let i=0;i<pills.length;i++){const a=rect(pills[i]);check(a.left>=p.left-1&&a.right<=p.right+1&&a.top>=p.top-1&&a.bottom<=p.bottom+1,'selector outside container');check(pills[i].clientHeight>=44,'small selector');for(let j=i+1;j<pills.length;j++){const b=rect(pills[j]);check(a.right<=b.left+1||b.right<=a.left+1||a.bottom<=b.top+1||b.bottom<=a.top+1,'selectors overlap');}check(!!d.querySelector(pills[i].getAttribute('href')),'missing target');}
+ for(let i=0;i<pills.length;i++){const a=rect(pills[i]);check(a.left>=p.left-1&&a.right<=p.right+1&&a.top>=p.top-1&&a.bottom<=p.bottom+1,'selector outside container');check(a.height>=44,'small selector');for(let j=i+1;j<pills.length;j++){const b=rect(pills[j]);check(a.right<=b.left+1||b.right<=a.left+1||a.bottom<=b.top+1||b.bottom<=a.top+1,'selectors overlap');}check(!!d.querySelector(pills[i].getAttribute('href')),'missing target');}
  for(const pill of pills){const target=d.querySelector(pill.getAttribute('href'));pill.click();await sleep(150);check(w.location.hash===pill.getAttribute('href'),'wrong anchor '+pill.textContent);check(rect(target).top>=-3&&rect(target).top<w.innerHeight-70,'jump destination not visible '+pill.textContent);}
  w.history.replaceState(null,'',url);w.scrollTo(0,Math.max(0,paths.offsetTop-185));
  }
