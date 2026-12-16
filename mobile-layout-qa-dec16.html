@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Mobile responsive QA | Temporary preview only</title><style>body{font:14px system-ui;margin:16px;background:#f4f2ec;color:#2c332f}h1{font-size:22px}#results{white-space:pre-wrap;background:white;border:1px solid #bbb;padding:12px;min-height:100px}#frames{display:flex;gap:12px;flex-wrap:wrap;align-items:start}iframe{display:block;border:1px solid #aaa;background:white;height:700px}h2{font-size:15px;margin:8px 0}</style></head><body><h1>Responsive QA — temporary preview only</h1><pre id="results">Loading test cases…</pre><div id="frames"></div><script>
+const cases=[['Curriculum 320',320,'/curriculum.html'],['Curriculum 390',390,'/curriculum.html'],['Curriculum 430',430,'/curriculum.html'],['Curriculum 768',768,'/curriculum.html'],['Curriculum desktop',1100,'/curriculum.html'],['Home 390',390,'/index.html'],['Shop 390',390,'/Shop.html'],['Approach 390',390,'/philosophy.html'],['Samples 320',320,'/free-samples.html']];
+const out=document.getElementById('results');out.textContent='';const rect=e=>e.getBoundingClientRect();const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+for(const [label,width,url] of cases){
+ const card=document.createElement('div');card.innerHTML='<h2>'+label+'</h2>';const frame=document.createElement('iframe');frame.width=width;frame.title=label;card.append(frame);document.getElementById('frames').append(card);
+ frame.addEventListener('load',async()=>{try{
+ const w=frame.contentWindow,d=frame.contentDocument;await d.fonts.ready;await sleep(150);
+ const errors=[];const check=(v,msg)=>{if(!v)errors.push(msg)};
+ const tabs=d.querySelector('.tabbar'),bar=rect(tabs),links=[...tabs.querySelectorAll('a')],main=d.querySelector('.ds-main-nav'),btn=d.querySelector('.hamburger'),menu=d.querySelector('.mobile-nav');
+ check(!!main,'header missing');
+ if(width<=820){
+ check(w.getComputedStyle(tabs).display==='grid','phone bar missing');
+ check(links.length===4,'wrong tab count');
+ check(bar.left>=-1&&bar.right<=width+1,'bar extends past viewport');
+ check(Math.abs(bar.bottom-w.innerHeight)<=1,'bar not fixed to bottom');
+ for(const link of links){const l=rect(link),t=rect(link.querySelector('span'));check(l.width>=44&&l.height>=44,'small touch target '+link.textContent);check(t.left>=l.left-1&&t.right<=l.right+1,'label overflow '+link.textContent);}
+ for(let i=1;i<links.length;i++)check(rect(links[i-1]).right<=rect(links[i]).left+1,'tabs overlap');
+ check(parseFloat(w.getComputedStyle(d.body).paddingBottom)>=bar.height-1,'missing bottom clearance');
+ btn.click();await sleep(50);check(btn.getAttribute('aria-expanded')==='true','menu not expanded');check(w.getComputedStyle(menu).display==='flex','menu not visible');check(rect(menu).bottom<=bar.top+1,'menu overlaps bottom bar');check([...menu.querySelectorAll('a')].some(a=>a.textContent==='Reading Room Membership'),'membership missing');btn.click();check(btn.getAttribute('aria-expanded')==='false','menu not closed');
+ }else check(w.getComputedStyle(tabs).display==='none','desktop phone bar visible');
+ const paths=d.querySelector('.paths');if(paths){
+ const p=rect(paths);const pills=[...paths.querySelectorAll('a')];const hs=d.querySelector('#hs');check(w.getComputedStyle(paths).position==='static','selectors sticky');check(p.height>=paths.scrollHeight-1,'selectors overflow container');check(p.bottom<=rect(hs).top+1,'selectors overlap next section');
+ for(let i=0;i<pills.length;i++){const a=rect(pills[i]);check(a.left>=p.left-1&&a.right<=p.right+1&&a.top>=p.top-1&&a.bottom<=p.bottom+1,'selector outside container');check(pills[i].clientHeight>=44,'small selector');for(let j=i+1;j<pills.length;j++){const b=rect(pills[j]);check(a.right<=b.left+1||b.right<=a.left+1||a.bottom<=b.top+1||b.bottom<=a.top+1,'selectors overlap');}check(!!d.querySelector(pills[i].getAttribute('href')),'missing target');}
+ for(const pill of pills){const target=d.querySelector(pill.getAttribute('href'));pill.click();await sleep(150);check(w.location.hash===pill.getAttribute('href'),'wrong anchor '+pill.textContent);check(rect(target).top>=-3&&rect(target).top<w.innerHeight-70,'jump destination not visible '+pill.textContent);}
+ w.history.replaceState(null,'',url);w.scrollTo(0,Math.max(0,paths.offsetTop-185));
+ }
+ check(d.documentElement.scrollWidth<=w.innerWidth+1,'horizontal page overflow: '+d.documentElement.scrollWidth);
+ out.textContent+=label+': '+(errors.length?'FAIL — '+errors.join('; '):'PASS')+'\n';
+ }catch(e){out.textContent+=label+': ERROR '+e.message+'\n';}}, {once:true});frame.src=url;
+}
+</script></body></html>
