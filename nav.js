@@ -30,7 +30,7 @@
   const navHTML = `
 <nav class="ds-main-nav" aria-label="Primary navigation">
   <a href="index.html" class="nav-logo-wrap">
-    <img src="images/web-app-manifest-192x192.png?v=2" alt="Delight &amp; Savor" class="nav-logo-img" />
+    <img src="images/web-app-manifest-192x192.png?v=3" alt="Delight &amp; Savor" class="nav-logo-img" />
     <div class="nav-logo-text">
       Delight &amp; Savor
       <span>Beauty. Meaning. Connection.</span>
@@ -61,9 +61,9 @@
 </nav>`;
  /* ── INJECT FAVICON + APPLE TOUCH ICON ── */
 [
-  { rel: 'icon', type: 'image/png', sizes: '96x96', href: 'images/favicon-96x96.png?v=2' },
-  { rel: 'shortcut icon', href: 'images/favicon.ico?v=2' },
-  { rel: 'apple-touch-icon', sizes: '180x180', href: 'images/apple-touch-icon.png?v=2' },
+  { rel: 'icon', type: 'image/png', sizes: '96x96', href: 'images/favicon-96x96.png?v=3' },
+  { rel: 'shortcut icon', href: 'images/favicon.ico?v=3' },
+  { rel: 'apple-touch-icon', sizes: '180x180', href: 'images/apple-touch-icon.png?v=3' },
   { rel: 'manifest', href: 'images/site.webmanifest' }
 ].forEach(function (i) {
   const link = document.createElement('link');
@@ -160,7 +160,7 @@
 <footer>
   <div class="footer-inner">
     <div class="footer-brand">
-      <img src="images/web-app-manifest-192x192.png?v=2" alt="Delight &amp; Savor" class="footer-logo" />
+      <img src="images/web-app-manifest-192x192.png?v=3" alt="Delight &amp; Savor" class="footer-logo" />
       <p>Charlotte Mason upper-level literature and language arts for the student who is ready to read deeply.</p>
       <div class="footer-email">
         <p>From the Ranch &amp; the Desk &mdash; one monthly letter.</p>
@@ -206,11 +206,11 @@
     <p>Also from Delight &amp; Savor</p>
     <div class="footer-apps-row">
       <a href="https://margin.delightandsavor.com" target="_blank" rel="noopener">
-        <img src="images/margin_logo-rounded-512.png?v=2" alt="In the Margin app icon" />
+        <img src="images/margin_logo-rounded-512.png?v=3" alt="In the Margin app icon" />
         In the Margin
       </a>
       <a href="https://tend-ds.netlify.app" target="_blank" rel="noopener">
-        <img src="images/tend_logo-rounded-512.png?v=2" alt="Tend app icon" />
+        <img src="images/tend_logo-rounded-512.png?v=3" alt="Tend app icon" />
         Tend
       </a>
     </div>
