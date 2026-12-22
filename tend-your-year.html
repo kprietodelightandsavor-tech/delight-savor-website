@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tend Your Year · A Charlotte Mason Planning Conversation · Delight &amp; Savor</title>
+  <link rel="canonical" href="https://delightandsavor.com/tend-your-year">
+  <meta name="theme-color" content="#49686B">
+  <meta name="description" content="A free Charlotte Mason planning conversation you have with the AI you already use. It begins with what your family already has, protects your rest and your children's margin, and ends with a plan you can keep.">
+  <meta property="og:title" content="Tend Your Year · A Charlotte Mason planning conversation">
+  <meta property="og:description" content="Plan an unhurried homeschool year with the AI you already use. Free from Delight &amp; Savor.">
+  <meta property="og:url" content="https://delightandsavor.com/tend-your-year">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Delight &amp; Savor">
+  <meta property="og:image" content="https://www.delightandsavor.com/images/kim-journaling.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/tokens.css">
+  <link rel="stylesheet" href="/ds-unified.css">
+  <style>
+    .tyy{max-width:640px;margin:var(--s7) auto 0}
+    .tyy .art{display:block;width:84px;height:auto;margin:0 0 var(--s4)}
+    .tyy .lede{margin-top:var(--s4)}
+    .tyy ul.gives{list-style:none;padding:0;margin:var(--s5) 0 0}
+    .tyy ul.gives li{position:relative;padding-left:22px;margin-bottom:var(--s3);font-size:18px;line-height:1.55}
+    .tyy ul.gives li::before{content:"";position:absolute;left:0;top:.7em;width:10px;height:1px;background:var(--ds-ochre)}
+    .tyy form{margin-top:var(--s6);padding:var(--s5);background:var(--ds-paper-warm);border:1px solid var(--ds-rule-strong);border-radius:8px}
+    .tyy form h2{font-size:24px;margin-bottom:var(--s2)}
+    .tyy .field{display:block;margin-top:var(--s4)}
+    .tyy .field span{display:block;font-family:var(--sans);font-size:14px;font-weight:500;color:var(--ds-juniper);margin-bottom:6px}
+    .tyy input[type=text],.tyy input[type=email]{width:100%;min-height:48px;padding:0 14px;font:17px var(--sans);color:var(--ds-ink);background:#fff;border:1px solid var(--ds-rule-strong);border-radius:6px}
+    .tyy input:focus{outline:2px solid var(--ds-juniper);outline-offset:1px}
+    .tyy .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+    .tyy button.btn{width:100%;margin-top:var(--s5);font-size:16px}
+    .tyy button[disabled]{opacity:.6;cursor:default}
+    .tyy .fine{margin-top:var(--s3);font-family:var(--sans);font-size:13.5px;color:var(--ds-ink-soft)}
+    .tyy .err{margin-top:var(--s3);font-family:var(--sans);font-size:15px;color:#8A3B2E;min-height:1.4em}
+    .tyy .thanks{display:none;margin-top:var(--s6);padding:var(--s5);background:var(--ds-paper-warm);border:1px solid var(--ds-rule-strong);border-radius:8px}
+    .tyy .thanks.on{display:block}
+    .tyy .thanks h2{font-size:26px}
+    .tyy .thanks p{font-size:18px;line-height:1.55;margin-top:var(--s3)}
+    .tyy .after{margin-top:var(--s7);padding-top:var(--s5);border-top:1px solid var(--ds-rule-strong)}
+    .tyy .after p{font-size:18px;line-height:1.55;margin-top:var(--s3)}
+  </style>
+</head>
+<body>
+<main>
+  <div class="tyy">
+    <img class="art" src="images/botanical-transparent.png" alt="">
+    <p class="page-q">A free Charlotte Mason planning conversation</p>
+    <h1>Tend Your Year</h1>
+    <p class="lede">An unhurried planning conversation you have with the AI you already use: ChatGPT, Claude or any other. It begins with what your family already has, protects your rest and your children's margin, and ends with a plan you can keep.</p>
+
+    <ul class="gives">
+      <li>It looks at the books and curriculum you already use before suggesting anything new.</li>
+      <li>It shapes a week that fits your real days, with breaks that stay breaks.</li>
+      <li>It gathers small Mother Culture invitations and goals for you, not only for your children.</li>
+      <li>You come back to it each term for a check-in, without starting over.</li>
+    </ul>
+
+    <form id="tyy-form" novalidate>
+      <h2>Send me the prompt</h2>
+      <p>It comes by email, with a button that copies the whole thing in one tap.</p>
+      <label class="field"><span>First name</span>
+        <input type="text" name="name" autocomplete="given-name" maxlength="80">
+      </label>
+      <label class="field"><span>Email</span>
+        <input type="email" name="email" autocomplete="email" inputmode="email" required>
+      </label>
+      <label class="hp" aria-hidden="true">Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+      <button class="btn btn-primary" type="submit">Send me Tend Your Year</button>
+      <p class="err" id="tyy-err" role="alert"></p>
+      <p class="fine">You'll also hear from me now and then about Tend and Delight &amp; Savor. Unsubscribe any time.</p>
+    </form>
+
+    <div class="thanks" id="tyy-thanks" tabindex="-1">
+      <h2>It's on its way</h2>
+      <p>Look in your inbox for <em>Your Tend Your Year prompt</em>. If it isn't there in a few minutes, check your promotions or spam folder.</p>
+      <p>Can't wait? <a href="https://tend-ds.netlify.app/tend-your-year/">Copy the prompt now</a>.</p>
+    </div>
+
+    <div class="after">
+      <h2>When the conversation is done</h2>
+      <p>Your AI gives you a plan, a short snapshot to save for next term, and a block you can bring into <a href="https://tend-ds.netlify.app/">Tend</a>, the planner that grows from this conversation. Tend lays your plan into your week, lets you approve every change, and keeps your days unhurried.</p>
+    </div>
+  </div>
+</main>
+<script>
+(function () {
+  var form = document.getElementById('tyy-form');
+  var err = document.getElementById('tyy-err');
+  var thanks = document.getElementById('tyy-thanks');
+  var btn = form.querySelector('button');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    err.textContent = '';
+    var email = form.email.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+      err.textContent = 'Please check your email address.';
+      form.email.focus();
+      return;
+    }
+    btn.disabled = true; btn.textContent = 'Sending…';
+    fetch('/.netlify/functions/tend-your-year-signup', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ name: form.name.value.trim(), email: email, website: form.website.value })
+    }).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, d: d }; });
+    }).then(function (res) {
+      if (!res.ok) throw new Error(res.d.error || "That didn't go through. Please try again in a minute.");
+      form.style.display = 'none';
+      thanks.className = 'thanks on';
+      thanks.focus();
+    }).catch(function (e2) {
+      err.textContent = e2.message || "That didn't go through. Please try again in a minute.";
+      btn.disabled = false; btn.textContent = 'Send me Tend Your Year';
+    });
+  });
+})();
+</script>
+<script src="nav.js?v=4"></script>
+</body>
+</html>
